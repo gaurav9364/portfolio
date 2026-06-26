@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaurav Yadav | Python Developer &amp; Backend Engineer</title>
+  <meta name="description" content="Portfolio of Gaurav Yadav — Aspiring Software Developer specializing in Python, Django, Backend Development, and Machine Learning.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============================
+  NAVBAR
+  ============================ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">
+        <span class="brand-mark"></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================
+  HERO
+  ============================ -->
+  <section id="hero" class="hero-section">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center min-vh-100">
+        <div class="col-lg-8">
+          <p class="hero-greeting" data-aos="fade-up" data-aos-delay="100">Hello, I'm</p>
+          <h1 class="hero-name" data-aos="fade-up" data-aos-delay="200">Gaurav Yadav</h1>
+          <div class="hero-type-wrapper" data-aos="fade-up" data-aos-delay="300">
+            <span class="hero-type-prefix">I do</span>
+            <span class="hero-type" id="typewriter"></span>
+          </div>
+          <p class="hero-desc" data-aos="fade-up" data-aos-delay="400">
+            Aspiring Software Developer with a strong foundation in Python, Django, and backend development. 
+            Passionate about building scalable web applications and exploring AI/ML solutions.
+          </p>
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="500">
+            <a href="#projects" class="btn btn-accent me-3">
+              <i class="bi bi-folder2-open me-2"></i>View Projects
+            </a>
+            <a href="Gaurav%20Yadav%20Python.pdf" class="btn btn-accent me-3" download>
+              <i class="bi bi-file-earmark-pdf me-2"></i>Download CV
+            </a>
+            <a href="#contact" class="btn btn-outline-accent">
+              <i class="bi bi-envelope me-2"></i>Contact Me
+            </a>
+          </div>
+          <div class="hero-socials" data-aos="fade-up" data-aos-delay="600">
+            <a href="https://github.com/gaurav9364" target="_blank" class="social-link" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/gaurav-yadav-1b5aa3229/" target="_blank" class="social-link" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://leetcode.com/gaurav9364/" target="_blank" class="social-link" aria-label="LeetCode">
+              <i class="bi bi-code-square"></i>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-4 d-none d-lg-block" data-aos="fade-left" data-aos-delay="400">
+          <div class="hero-code-window">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-title">profile.py</span>
+            </div>
+            <div class="code-body">
+              <pre><code><span class="code-keyword">class</span> <span class="code-class">GauravYadav</span>:
+    <span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):
+        self.name = <span class="code-string">"Gaurav Yadav"</span>
+        self.role = <span class="code-string">"Python &amp; Django Developer"</span>
+        self.location = <span class="code-string">"Gurugram, India"</span>
+        self.skills = [<span class="code-string">"Python"</span>, <span class="code-string">"Django"</span>,
+                       <span class="code-string">"DRF"</span>, <span class="code-string">"HTML/CSS"</span>,
+                       <span class="code-string">"SQL"</span>, <span class="code-string">"ML"</span>]
+    
+    <span class="code-keyword">def</span> <span class="code-func">status</span>(self):
+        return <span class="code-string">"🚀 Actively building &amp; learning"</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <i class="bi bi-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ============================
+  ABOUT
+  ============================ -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="about-img-wrapper">
+            <div class="about-img-placeholder">
+              <i class="bi bi-person-badge"></i>
+              <span>Gaurav Yadav</span>
+            </div>
+            <div class="about-stats-grid">
+              <div class="stat-item">
+                <span class="stat-num">20+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">15+</span>
+                <span class="stat-label">Skills</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">2</span>
+                <span class="stat-label">Internships</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Building Scalable<br><span class="gradient-text">Backend Solutions</span></h2>
+          <p class="about-text">
+            I'm an <strong>Aspiring Software Developer</strong> with a strong foundation in Python, Django, and backend development. 
+            I completed my B.Tech in Information Technology from NIET, Greater Noida in July 2025, and I'm passionate about 
+            building scalable web applications, RESTful APIs, and AI-powered solutions.
+          </p>
+          <p class="about-text">
+            With hands-on experience as a <strong>Software Research Intern at Raphe Mphibr</strong> and an 
+            <strong>LLM Post Trainee Intern at Ethara AI</strong>, I've worked on drone navigation systems, 
+            AI evaluation platforms, and production-ready Django applications. I specialize in turning complex 
+            requirements into clean, maintainable code.
+          </p>
+          <p class="about-text">
+            I'm actively seeking opportunities as a <strong>Python Developer, Backend Engineer, or Data Analyst</strong> 
+            where I can contribute to meaningful projects and continue growing as a software professional. 
+            I also solve problems on LeetCode and explore new technologies to stay current.
+          </p>
+
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-icon"><i class="bi bi-geo-alt"></i></span>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">Gurugram, Haryana, India</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon"><i class="bi bi-mortarboard"></i></span>
+              <div>
+                <span class="info-label">Education</span>
+                <span class="info-value">B.Tech IT @ NIET, Greater Noida</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon"><i class="bi bi-envelope"></i></span>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value">gauravyadav4664@gmail.com</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon"><i class="bi bi-file-earmark-pdf"></i></span>
+              <div>
+                <span class="info-label">Resume</span>
+                <span class="info-value"><a href="Gaurav%20Yadav%20Python.pdf" class="resume-link" download>Download CV <i class="bi bi-download ms-1"></i></a></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+  SKILLS
+  ============================ -->
+  <section id="skills" class="section-padding bg-surface">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">My Skills</p>
+        <h2 class="section-title">Technologies &amp; <span class="gradient-text">Expertise</span></h2>
+        <p class="section-desc">Tools and technologies I work with to bring ideas to life</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Languages -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <i class="bi bi-code-slash"></i>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Python</span>
+                  <span>92%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width:92%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>SQL</span>
+                  <span>85%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width:85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>HTML / CSS</span>
+                  <span>88%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width:88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>JavaScript</span>
+                  <span>70%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width:70%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frameworks & Libraries -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <i class="bi bi-gear-wide-connected"></i>
+              <h3>Frameworks &amp; Libraries</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Django</span>
+                  <span>88%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width:88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Django REST Framework</span>
+                  <span>80%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width:80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>NumPy / Pandas</span>
+                  <span>82%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width:82%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Matplotlib / Seaborn</span>
+                  <span>78%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width:78%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <i class="bi bi-database"></i>
+              <h3>Databases</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools & Platforms -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <i class="bi bi-tools"></i>
+              <h3>Tools &amp; Platforms</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Git &amp; GitHub</span>
+              <span class="skill-tag">Firebase</span>
+              <span class="skill-tag">Google Colab</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Responsive UI</span>
+              <span class="skill-tag">Basic ML</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+  EXPERIENCE
+  ============================ -->
+  <section id="experience" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">Experience</p>
+        <h2 class="section-title">Where I've <span class="gradient-text">Worked</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">Jan 2026 – Present</div>
+            <h3 class="timeline-role">LLM Post Trainee Intern</h3>
+            <h4 class="timeline-company">Ethara AI</h4>
+            <ul class="timeline-desc">
+              <li>Evaluating and improving AI performance on the Odoo platform using advanced prompt engineering techniques</li>
+              <li>Working with MultiMango for multi-model evaluation and RLHF to fine-tune LLM outputs</li>
+              <li>Collaborating on AI evaluation pipelines to enhance model accuracy and reliability</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">May 2025 – Aug 2025</div>
+            <h3 class="timeline-role">Software Research Intern</h3>
+            <h4 class="timeline-company">Raphe Mphibr</h4>
+            <ul class="timeline-desc">
+              <li>Worked on autonomous drone navigation systems using ROS2 and Microsoft AirSim simulation environment</li>
+              <li>Implemented publisher-subscriber architecture for real-time waypoint control and telemetry</li>
+              <li>Gained hands-on experience with Python-based robotics and simulation frameworks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+  PROJECTS
+  ============================ -->
+  <section id="projects" class="section-padding bg-surface">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">Projects</p>
+        <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+        <p class="section-desc">A selection of projects I've built and contributed to</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card">
+            <div class="project-icon"><i class="bi bi-hand-thumbs-up"></i></div>
+            <h3 class="project-title">Donation &amp; Volunteer Management System</h3>
+            <p class="project-desc">Full-stack Django web application for managing donations, volunteer registrations, and campaign tracking with role-based access and reporting.</p>
+            <div class="project-techs">
+              <span class="project-tech">Django</span>
+              <span class="project-tech">Python</span>
+              <span class="project-tech">SQL</span>
+              <span class="project-tech">Bootstrap</span>
+            </div>
+            <a href="https://github.com/gaurav9364" target="_blank" class="project-link">
+              <i class="bi bi-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card">
+            <div class="project-icon"><i class="bi bi-currency-dollar"></i></div>
+            <h3 class="project-title">Loan Default Prediction</h3>
+            <p class="project-desc">ML classification model predicting loan default risk using feature engineering, SMOTE for class imbalance, XGBoost, and comprehensive evaluation metrics.</p>
+            <div class="project-techs">
+              <span class="project-tech">Python</span>
+              <span class="project-tech">XGBoost</span>
+              <span class="project-tech">Scikit-learn</span>
+              <span class="project-tech">Pandas</span>
+            </div>
+            <a href="https://github.com/gaurav9364/Loan-Default-Prediction" target="_blank" class="project-link">
+              <i class="bi bi-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-card">
+            <div class="project-icon"><i class="bi bi-arrow-repeat"></i></div>
+            <h3 class="project-title">FlowSync – Team Task Manager</h3>
+            <p class="project-desc">Production-ready full-stack Team Task Management web app built with Django &amp; MySQL. Features role-based access, real-time task tracking, notifications, team collaboration, and submission workflows.</p>
+            <div class="project-techs">
+              <span class="project-tech">Django</span>
+              <span class="project-tech">MySQL</span>
+              <span class="project-tech">Bootstrap 5</span>
+              <span class="project-tech">REST API</span>
+            </div>
+            <a href="https://github.com/gaurav9364/flowsync-django" target="_blank" class="project-link">
+              <i class="bi bi-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card">
+            <div class="project-icon"><i class="bi bi-credit-card-2-front"></i></div>
+            <h3 class="project-title">Credit Card Fraud Detection</h3>
+            <p class="project-desc">Detects fraudulent transactions using supervised learning with preprocessing, class imbalance handling, and multiple classifier evaluation.</p>
+            <div class="project-techs">
+              <span class="project-tech">Python</span>
+              <span class="project-tech">XGBoost</span>
+              <span class="project-tech">Scikit-learn</span>
+              <span class="project-tech">Imbalanced-Learn</span>
+            </div>
+            <a href="https://github.com/gaurav9364/Credit-Card-Fraud-Detection" target="_blank" class="project-link">
+              <i class="bi bi-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-card">
+            <div class="project-icon"><i class="bi bi-cart3"></i></div>
+            <h3 class="project-title">Django E-Commerce</h3>
+            <p class="project-desc">Full-featured e-commerce platform with user authentication, product catalog, cart, wishlist, and order management using Django MVC architecture.</p>
+            <div class="project-techs">
+              <span class="project-tech">Django</span>
+              <span class="project-tech">Python</span>
+              <span class="project-tech">SQL</span>
+              <span class="project-tech">Bootstrap</span>
+            </div>
+            <a href="https://github.com/gaurav9364/django-ecommerce" target="_blank" class="project-link">
+              <i class="bi bi-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+  EDUCATION
+  ============================ -->
+  <section id="education" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">Education</p>
+        <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="edu-icon"><i class="bi bi-mortarboard-fill"></i></div>
+            <div class="edu-details">
+              <h3>Bachelor of Technology – Information Technology</h3>
+              <h4>NIET (Noida Institute of Engineering &amp; Technology), Greater Noida</h4>
+              <div class="edu-meta">
+                <span><i class="bi bi-calendar3"></i> 2021 – 2025 <span class="badge bg-accent ms-2">Completed</span></span>
+              </div>
+              <p>Completed B.Tech in Information Technology with a strong foundation in software development, data structures, algorithms, and modern engineering practices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="text-center mt-5 pt-4" data-aos="fade-up">
+        <p class="section-label">Certifications</p>
+        <h2 class="section-title">Professional <span class="gradient-text">Development</span></h2>
+      </div>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="cert-card">
+            <i class="bi bi-award-fill"></i>
+            <h4>Python Development</h4>
+            <p>Hands-on experience building Django web applications, REST APIs, and data-driven backends with Python</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="cert-card">
+            <i class="bi bi-award-fill"></i>
+            <h4>AI &amp; LLM Engineering</h4>
+            <p>Prompt engineering, multi-model evaluation with MultiMango, and RLHF fine-tuning for AI systems at Ethara AI</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="cert-card">
+            <i class="bi bi-award-fill"></i>
+            <h4>Robotics &amp; Simulation</h4>
+            <p>Autonomous drone navigation using ROS2 and AirSim simulation at Raphe Mphibr with real-time telemetry</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Achievements -->
+      <div class="row g-4 mt-2" data-aos="fade-up" data-aos-delay="100">
+        <div class="col-12">
+          <div class="achievement-card">
+            <i class="bi bi-trophy-fill"></i>
+            <p><strong>LeetCode</strong> – Actively solving data structures &amp; algorithms problems to sharpen problem-solving skills</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+  CONTACT
+  ============================ -->
+  <section id="contact" class="section-padding bg-surface">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6" data-aos="fade-right">
+          <p class="section-label">Get In Touch</p>
+          <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+          <p class="contact-desc">
+            I'm currently open to Python developer, backend engineering, data analyst, and 
+            AI/ML opportunities. Whether you have a project, a collaboration idea, or just 
+            want to say hello — I'd love to hear from you.
+          </p>
+
+          <div class="contact-links">
+            <a href="https://github.com/gaurav9364" target="_blank" class="contact-link-card">
+              <i class="bi bi-github"></i>
+              <div>
+                <span class="link-label">GitHub</span>
+                <span class="link-value">/gaurav9364</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/gaurav-yadav-1b5aa3229/" target="_blank" class="contact-link-card">
+              <i class="bi bi-linkedin"></i>
+              <div>
+                <span class="link-label">LinkedIn</span>
+                <span class="link-value">/in/gaurav-yadav-1b5aa3229</span>
+              </div>
+            </a>
+            <a href="https://leetcode.com/gaurav9364/" target="_blank" class="contact-link-card">
+              <i class="bi bi-code-square"></i>
+              <div>
+                <span class="link-label">LeetCode</span>
+                <span class="link-value">/gaurav9364</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+          <form class="contact-form" id="contactForm" action="https://formspree.io/f/xrewqpna" method="POST">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="form-group">
+                  <input type="text" class="form-control" name="name" placeholder="Your Name" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject">
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group">
+                  <textarea class="form-control" name="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-accent w-100">
+                  <i class="bi bi-send me-2"></i>Send Message
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+  FOOTER
+  ============================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#hero" class="footer-brand"><span class="footer-mark"></span></a>
+        <div class="footer-socials">
+          <a href="https://github.com/gaurav9364" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/gaurav-yadav-1b5aa3229/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://leetcode.com/gaurav9364/" target="_blank" aria-label="LeetCode"><i class="bi bi-code-square"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Gaurav Yadav. Built with <i class="bi bi-heart-fill text-danger"></i> and Bootstrap 5</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================
+  SCRIPTS
+  ============================ -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
