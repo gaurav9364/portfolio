@@ -113,12 +113,12 @@
   if (!el) return;
 
   const phrases = [
-    'Python & Django Development',
-    'Backend Engineering',
-    'REST APIs & Web Development',
-    'AI/ML & Prompt Engineering',
+    'AI/ML Engineering',
+    'RAG & LangChain Applications',
+    'Computer Vision with YOLOv8',
+    'FastAPI & REST API Development',
+    'Prompt Engineering & RLHF',
     'Data Analysis & Visualization',
-    'Full-Stack Web Development',
   ];
   let phraseIndex = 0;
   let charIndex = 0;

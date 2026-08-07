@@ -680,6 +680,13 @@ body {
   color: var(--accent-cyan);
 }
 
+.coursework-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
 /* ============================
    TIMELINE
    ============================ */
@@ -753,6 +760,11 @@ body {
   color: var(--text-secondary);
   font-weight: 500;
   margin-bottom: 12px;
+}
+
+.timeline-location {
+  font-weight: 400;
+  color: var(--text-muted);
 }
 
 .timeline-desc {
